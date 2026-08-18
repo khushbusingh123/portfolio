@@ -1,0 +1,206 @@
+.about {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    margin: 80px 10%;
+}
+
+.about-title {
+    position: relative;
+    text-align: center;
+}
+
+.about-title h1 {
+    padding: 0px 30px;
+    font-size: clamp(40px, 6vw, 80px);
+    font-weight: 600;
+}
+
+.about-title img {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    z-index: -1;
+    max-width: 160px;
+    width: 100%;
+}
+
+.about-sections {
+    display: flex;
+    gap: 80px;
+    width: 100%;
+    align-items: center;
+}
+
+.about-left {
+    flex-shrink: 0;
+}
+
+.about-left img {
+    height: 300px;
+    width: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.about-right {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    flex: 1;
+    width: 100%;
+}
+
+.about-para {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 34px;
+}
+
+.about-skills {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+}
+
+.about-skill {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.about-skill p {
+    min-width: 150px;
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.about-skill hr {
+    outline: none;
+    border: none;
+    width: 50%;
+    height: 8px;
+    border-radius: 50px;
+    background: linear-gradient(24deg, #DF8908 -5.09%, #B415FF 106.28%);
+}
+
+.about-achievements {
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+    margin-bottom: 80px;
+    gap: 20px;
+}
+
+.about-achievement {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    transition: 0.5s;
+}
+
+.about-achievement h1 {
+    font-size: clamp(36px, 5vw, 60px);
+    font-weight: 700;
+    background: linear-gradient(270deg, #DF8908 50.41%, #B415FF 90.25%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.about-achievement p {
+    font-size: 20px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.about-skill:hover {
+    transform: scale(1.03);
+    transition: 0.3s;
+}
+
+.about-achievement:hover {
+    transform: scale(1.08);
+    transition: 0.5s;
+}
+
+/* Tablet & Mobile Screens */
+@media (max-width: 992px) {
+    .about {
+        gap: 50px;
+        margin: 50px 5%;
+        align-items: center;
+    }
+
+    .about-sections {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .about-left img {
+        height: 220px;
+        width: 220px;
+    }
+
+    .about-right {
+        gap: 40px;
+    }
+
+    .about-para {
+        font-size: 18px;
+        line-height: 30px;
+    }
+
+    .about-skill {
+        gap: 20px;
+    }
+
+    .about-skill p {
+        min-width: 110px;
+        font-size: 18px;
+    }
+
+    .about-skill hr {
+        height: 6px;
+    }
+
+    .about-achievements {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 30px;
+        margin-bottom: 40px;
+    }
+
+    .about-achievement h1 {
+        font-size: 38px;
+    }
+
+    .about-achievement p {
+        font-size: 16px;
+    }
+}
+
+/* Extra Small Mobile Screens */
+@media (max-width: 480px) {
+    .about {
+        margin: 40px 15px;
+    }
+
+    .about-skill p {
+        min-width: 90px;
+        font-size: 16px;
+    }
+
+    .about-achievements {
+        flex-direction: column;
+        gap: 25px;
+    }
+}
